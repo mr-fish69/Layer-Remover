@@ -1,7 +1,0 @@
-{
-  "name": "Layer Remover",
-  "version": "${project.version}",
-  "classes": [
-    "org.layerremover.LayerRemoverPlugin"
-  ]
-}
